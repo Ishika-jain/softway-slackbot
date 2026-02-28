@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "SimpleGrammarly",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["https://app.slack.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+  "service_worker": "background.js",
+  "type": "module"
+},
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ]
+}
